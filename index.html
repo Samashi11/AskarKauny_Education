@@ -2390,6 +2390,9 @@
             identitas atau kualifikasi aktual.
           </p>
         </div>
+      <div style="text-align:center; margin-top:20px;">
+  <button id="btnGuru" onclick="tampilGuru()" style="background:#043C2B; color:white; border:0; padding:12px 28px; border-radius:999px; font-weight:700; cursor:pointer;">Lihat Selengkapnya ↓</button>
+</div>
       </section>
       <section class="dark">
         <div class="wrap">
@@ -2969,4 +2972,19 @@
       }
     </script>
   </body>
+  <script>
+let guruTerbuka = false;
+function tampilGuru(){
+  const semua = document.querySelectorAll('.teacherCard');
+  guruTerbuka = !guruTerbuka;
+  semua.forEach((el, i) => {
+    if(i >= 4) el.style.display = guruTerbuka ? '' : 'none';
+  });
+  document.getElementById('btnGuru').innerText = guruTerbuka ? 'Sembunyikan ↑' : 'Lihat Selengkapnya ↓';
+}
+document.addEventListener('DOMContentLoaded', () => {
+  const semua = document.querySelectorAll('.teacherCard');
+  semua.forEach((el, i) => { if(i >= 4) el.style.display = 'none'; });
+});
+</script>
 </html>
