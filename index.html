@@ -2972,19 +2972,5 @@
       }
     </script>
    <script>
-let guruTerbuka = false;
-function tampilGuru(){
-  const semua = document.querySelectorAll('.teacherCard');
-  guruTerbuka = !guruTerbuka;
-  semua.forEach((el, i) => {
-    if(i >= 4) el.style.display = guruTerbuka ? '' : 'none';
-  });
-  document.getElementById('btnGuru').innerText = guruTerbuka ? 'Sembunyikan ↑' : 'Lihat Selengkapnya ↓';
-}
-document.addEventListener('DOMContentLoaded', () => {
-  const semua = document.querySelectorAll('.teacherCard');
-  semua.forEach((el, i) => { if(i >= 4) el.style.display = 'none'; });
-});
-</script>
   </body>
 </html>
